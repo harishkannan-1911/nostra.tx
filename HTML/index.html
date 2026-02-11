@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <h1>Nostra</h1>
+        <div class="navbar-link">
+            <p class="navbar-link"><a href="index.html">Home</a></p>
+            <p class="navbar-link"><a href="collection.html">Collections</a></p>
+            <p class="navbar-link"><a href="contact.html">contact</a></p>
+
+
+        </div>
+        <div class="navbar-menu-toogel" onclick="showNavbar()">
+            <i class="fa-solid fa-bars"></i>
+
+        </div>
+    </nav>
+    <div class="side-navbar">
+        <p style="text-align: right;" onclick="closeNavbar()">
+            <i class="fa-solid fa-xmark"></i>
+        </p>
+        <div class="side-navbar-links">
+            <p class="side-navbar-link"><a href="index.html">Home</a></p>
+            <p class="side-navbar-link"><a href="collection.html">Collections</a></p>
+            <p class="side-navbar-link"><a href="contact.html">contact</a></p>
+
+        </div>
+    </div>
+    <div class="header">
+        <div>
+            <h1>Level up your style</h1>
+            <p>With our stunning Collections</p>
+            <button class="header-button">Shop Now</button>
+        </div>
+        <div>
+            <img class="header-image"
+                src="data:image/jpeg;base64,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"
+                alt="fashion">
+        </div>
+    </div>
+    <div class="service">
+        <div class="service-container-1">
+            <div>
+                <h2>We Provide Best</h2>
+                <h2>Customer Experience</h2>
+            </div>
+            <div>
+                <p>|| We ensure that our customer have the best shopping experience</p>
+            </div>
+        </div>
+        <div class="service-container-2">
+            <div>
+                <i class="fa-regular fa-face-smile"></i>
+                <h4>Satisfaction Guarantee</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit, tempore hic nostrum.</p>
+            </div>
+            <div>
+                <i class="fa-regular fa-face-smile"></i>
+                <h4>New Arrival Eveery Day</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit, tempore hic nostrum.</p>
+            </div>
+            <div>
+                <i class="fa-regular fa-face-smile"></i>
+                <h4>Fast & Free shopping </h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit, tempore hic nostrum.</p>
+            </div>
+        </div>
+    </div>
+    </div>
+    <div>
+        <h2 style="padding: 20px;">New Arrival</h2>
+        <div class="new-arrival">
+            <div class="new-arrival-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt4uXXOub1kQsrPbKUmiHLV9yLe5QRW7xPnA&s">
+                <button>Shop Now <i class="fa-solid fa-arrow-right"></i> </button>
+            </div>
+            <div class="new-arrival-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgDm6hu7B0sKaBCurb8ZvEZdAU0O0zJlcCng&s">
+                <button>Shop Now <i class="fa-solid fa-arrow-right"></i> </button>
+            </div>
+            <div class="new-arrival-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn9FZCnF_W6XdWAg9YK3-PnGTC-Qo89hRwWQ&s">
+                <button>Shop Now <i class="fa-solid fa-arrow-right"></i> </button>
+            </div>
+            <div class="new-arrival-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU56_AaVD87DaLKDJd_5ebkH8hrcHdv50yrA&s">
+                <button>Shop Now <i class="fa-solid fa-arrow-right"></i> </button>
+            </div>
+        </div>
+    </div>
+     </div>
+    <div>
+        <h2 style="padding: 20px;">Most Wanted</h2>
+        <div class="new-arrival">
+            <div class="new-arrival-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt4uXXOub1kQsrPbKUmiHLV9yLe5QRW7xPnA&s">
+                <button>Shop Now <i class="fa-solid fa-arrow-right"></i> </button>
+            </div>
+            <div class="new-arrival-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgDm6hu7B0sKaBCurb8ZvEZdAU0O0zJlcCng&s">
+                <button>Shop Now <i class="fa-solid fa-arrow-right"></i> </button>
+            </div>
+            <div class="new-arrival-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn9FZCnF_W6XdWAg9YK3-PnGTC-Qo89hRwWQ&s">
+                <button>Shop Now <i class="fa-solid fa-arrow-right"></i> </button>
+            </div>
+            <div class="new-arrival-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU56_AaVD87DaLKDJd_5ebkH8hrcHdv50yrA&s">
+                <button>Shop Now <i class="fa-solid fa-arrow-right"></i> </button>
+            </div>
+        </div>
+        <div class="news">
+            <h2>Join Our News Letter</h2>
+            <p>Signup for our email newsletter to get exclusive discounts and updates and more</p>
+            <div>
+                <input type="text" class="search">
+            </div>
+            <div>
+                <button>Subscribe</button>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="footer-container">
+                <div class="footer-box-1">
+                    <h2 class="headingtext">Nostra</h2>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Inventore laborum suscipit unde perspiciatis, quibusdam amet, quaerat repudiandae earum maxime impedit adipisci laudantium minus, animi reiciendis quo veniam tenetur. Labore, libero.</p>
+                    <div class="footer-icon-container">
+                        <i class="fa-brands fa-instagram" style="color:white"></i>
+                        <i class="fa-brands fa-twitter" style="color:white"></i>
+                        <i class="fa-brands fa-facebook" style="color:white"></i>
+                    </div>
+                </div>
+            </div>
+            <p>@ 2024 Nostra.com</p>
+        </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
